@@ -1,0 +1,13 @@
+{
+  "name": "atelier-rag-la-rustine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Atelier pratique RAG et recherche vectorielle en Node.js sans dépendance externe",
+  "scripts": {
+    "ingest": "node src/ingest.js",
+    "search": "node src/search.js",
+    "chat": "node src/chat.js",
+    "hybrid": "node src/hybrid.js"
+  }
+}
